@@ -1,0 +1,12 @@
+# Optional: run baidu/Unlimited-SVG inside the ComfyUI process (backend = "hf"), no vLLM server.
+# Versions pinned to the official infer_hf.py. WARNING: downgrades transformers to 4.46.3, which can
+# break other ComfyUI node packs; prefer a dedicated environment or the vLLM backend.
+torch
+transformers==4.46.3
+tokenizers==0.20.3
+safetensors
+einops
+addict
+easydict
+accelerate
+huggingface_hub

@@ -1,0 +1,63 @@
+{
+  "last_node_id": 5,
+  "last_link_id": 5,
+  "nodes": [
+    {
+      "id": 1, "type": "LoadImage", "pos": [40, 120], "size": [320, 420], "flags": {}, "order": 0, "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {"name": "IMAGE", "type": "IMAGE", "links": [1], "slot_index": 0},
+        {"name": "MASK", "type": "MASK", "links": [5], "slot_index": 1}
+      ],
+      "properties": {"Node name for S&R": "LoadImage"},
+      "widgets_values": ["example.png", "image"]
+    },
+    {
+      "id": 2, "type": "UnlimitedSVGBackend", "pos": [40, 580], "size": [320, 150], "flags": {}, "order": 1, "mode": 0,
+      "inputs": [],
+      "outputs": [{"name": "USVG_BACKEND", "type": "USVG_BACKEND", "links": [2], "slot_index": 0}],
+      "properties": {"Node name for S&R": "UnlimitedSVGBackend"},
+      "widgets_values": ["vllm", "http://127.0.0.1:10000/v1", "Unlimited-SVG", "baidu/Unlimited-SVG"]
+    },
+    {
+      "id": 3, "type": "UnlimitedSVGVectorize", "pos": [420, 300], "size": [320, 230], "flags": {}, "order": 2, "mode": 0,
+      "inputs": [
+        {"name": "backend", "type": "USVG_BACKEND", "link": 2},
+        {"name": "image", "type": "IMAGE", "link": 1},
+        {"name": "mask", "type": "MASK", "link": 5}
+      ],
+      "outputs": [
+        {"name": "svg", "type": "STRING", "links": [3], "slot_index": 0},
+        {"name": "preview", "type": "IMAGE", "links": [4], "slot_index": 1},
+        {"name": "info", "type": "STRING", "links": null, "slot_index": 2}
+      ],
+      "properties": {"Node name for S&R": "UnlimitedSVGVectorize"},
+      "widgets_values": [0.0, 30000, true, false, 0, "fixed"]
+    },
+    {
+      "id": 4, "type": "UnlimitedSVGSave", "pos": [800, 120], "size": [300, 80], "flags": {}, "order": 3, "mode": 0,
+      "inputs": [{"name": "svg", "type": "STRING", "link": 3}],
+      "outputs": [],
+      "properties": {"Node name for S&R": "UnlimitedSVGSave"},
+      "widgets_values": ["usvg/svg"]
+    },
+    {
+      "id": 5, "type": "PreviewImage", "pos": [800, 260], "size": [320, 460], "flags": {}, "order": 4, "mode": 0,
+      "inputs": [{"name": "images", "type": "IMAGE", "link": 4}],
+      "outputs": [],
+      "properties": {"Node name for S&R": "PreviewImage"},
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [1, 1, 0, 3, 1, "IMAGE"],
+    [2, 2, 0, 3, 0, "USVG_BACKEND"],
+    [3, 3, 0, 4, 0, "STRING"],
+    [4, 3, 1, 5, 0, "IMAGE"],
+    [5, 1, 1, 3, 2, "MASK"]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

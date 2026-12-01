@@ -1,0 +1,10 @@
+# Installed by ComfyUI-Manager / `pip install -r requirements.txt` in the ComfyUI environment.
+# Client side only (talks to a vLLM server). The in-process HF backend pins transformers==4.46.3,
+# which would downgrade transformers for every other node pack, so it is NOT installed here:
+#   pip install -r requirements-hf.txt   (only in an environment where that pin is acceptable)
+numpy
+pillow
+lxml
+opencv-python-headless>=4.8
+resvg-py>=0.2
+openai>=1.0

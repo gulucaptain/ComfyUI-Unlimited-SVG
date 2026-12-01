@@ -1,0 +1,7 @@
+# install the parent package instead when possible:  pip install -e ../..
+numpy
+pillow
+lxml
+opencv-python-headless>=4.8
+resvg-py>=0.2
+openai>=1.0

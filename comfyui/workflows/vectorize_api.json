@@ -1,0 +1,7 @@
+{
+  "1": {"class_type": "LoadImage", "inputs": {"image": "example.png"}},
+  "2": {"class_type": "UnlimitedSVGBackend", "inputs": {"backend": "vllm", "vllm_url": "http://127.0.0.1:10000/v1", "served_model_name": "Unlimited-SVG", "hf_model": "baidu/Unlimited-SVG"}},
+  "3": {"class_type": "UnlimitedSVGVectorize", "inputs": {"backend": ["2", 0], "image": ["1", 0], "mask": ["1", 1], "temperature": 0.0, "max_new_tokens": 30000, "keep_transparency": true, "remove_background": false, "seed": 0}},
+  "4": {"class_type": "UnlimitedSVGSave", "inputs": {"svg": ["3", 0], "filename_prefix": "usvg/svg"}},
+  "5": {"class_type": "SaveImage", "inputs": {"images": ["3", 1], "filename_prefix": "usvg/preview"}}
+}

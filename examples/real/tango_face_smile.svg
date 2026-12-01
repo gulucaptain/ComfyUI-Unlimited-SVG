@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0.00 0.00 1024.00 1024.00">
+  <defs>
+    <radialGradient id="ground-shadow">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.3"/>
+      <stop offset="45%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="inset-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffedb"/>
+      <stop offset="48%" stop-color="#fff2c6"/>
+      <stop offset="100%" stop-color="#ffe6b5"/>
+    </linearGradient>
+    <radialGradient id="face-light" cx="35%" cy="31%" r="72%">
+      <stop offset="0%" stop-color="#fffbc6"/>
+      <stop offset="35%" stop-color="#fcf38b"/>
+      <stop offset="64%" stop-color="#f9df5e"/>
+      <stop offset="83%" stop-color="#ffbc3e"/>
+      <stop offset="100%" stop-color="#ffb333"/>
+    </radialGradient>
+    <linearGradient id="smile-shading" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#626262"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    </g>
+  <g id="ground-shadow__dup2">
+    <ellipse cx="520" cy="830" rx="425" ry="140" fill="url(#ground-shadow)"/>
+  </g>
+  <g id="face-rim">
+    <circle cx="517" cy="493" r="394" fill="#948a00"/>
+  </g>
+  <g id="face-inset-border">
+    <circle cx="517" cy="493" r="375" fill="url(#inset-rim)"/>
+  </g>
+  <g id="face">
+    <path fill="url(#face-light)" d="M517 137C714 137 872 296 872 493 872 689 714 848 517 848 321 848 163 689 163 493 163 296 321 137 517 137Z"/>
+  </g>
+  <g id="eye-highlights" fill="#fffbd0" opacity="0.8">
+    <path d="M411 282C440 282 464 325 464 375 464 428 440 473 411 473 381 473 357 428 357 375 357 325 381 282 411 282Z"/>
+    <path d="M609 282C639 282 662 325 662 375 662 428 639 473 609 473 580 473 556 428 556 375 556 325 580 282 609 282Z"/>
+  </g>
+  <g id="eyes" fill="#000000">
+    <path d="M411 268C440 268 464 311 464 365 464 418 440 461 411 461 381 461 357 418 357 365 357 311 381 268 411 268Z"/>
+    <path d="M609 268C639 268 662 311 662 365 662 418 639 461 609 461 580 461 556 418 556 365 556 311 580 268 609 268Z"/>
+  </g>
+  <g id="smile-highlight">
+    <path fill="#ffe18a" d="M236 508C320 610 400 650 517 650 634 650 714 610 796 512 726 650 640 720 517 720 394 720 308 650 236 508Z"/>
+  </g>
+  <g id="smile">
+    <path fill="url(#smile-shading)" d="M236 508C320 610 400 650 517 650 634 650 714 610 796 512 726 640 640 704 517 704 394 704 308 640 236 508Z"/>
+  </g>
+</svg>

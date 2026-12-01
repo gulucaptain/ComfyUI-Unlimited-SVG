@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0.00 0.00 1024.00 1024.00">
+  <defs>
+    <linearGradient id="wood" gradientUnits="userSpaceOnUse" x1="512" y1="375" x2="580" y2="428">
+      <stop offset="0" stop-color="#a65b08"/>
+      <stop offset="0.3" stop-color="#d77b0b"/>
+      <stop offset="0.5" stop-color="#e58a12"/>
+      <stop offset="0.8" stop-color="#a65b08"/>
+      <stop offset="1" stop-color="#814203"/>
+    </linearGradient>
+    <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="300" y1="602" x2="375" y2="660">
+      <stop offset="0" stop-color="#a0a19d"/>
+      <stop offset="0.5" stop-color="#c5c6c2"/>
+      <stop offset="1" stop-color="#8e908b"/>
+    </linearGradient>
+    <linearGradient id="blade-face" gradientUnits="userSpaceOnUse" x1="311" y1="602" x2="375" y2="655">
+      <stop offset="0" stop-color="#b5b6b3"/>
+      <stop offset="0.5" stop-color="#d0d1ce"/>
+      <stop offset="1" stop-color="#a5a6a3"/>
+    </linearGradient>
+    <linearGradient id="bristle-shading" gradientUnits="userSpaceOnUse" x1="119" y1="777" x2="201" y2="864">
+      <stop offset="0" stop-color="#4c4c4b"/>
+      <stop offset="0.5" stop-color="#30302f"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="handle-shading" gradientUnits="userSpaceOnUse" x1="701" y1="154" x2="806" y2="300">
+      <stop offset="0" stop-color="#2b4f8b"/>
+      <stop offset="1" stop-color="#234b88"/>
+    </linearGradient>
+    <linearGradient id="cap-shading" gradientUnits="userSpaceOnUse" x1="643" y1="205" x2="876" y2="256">
+      <stop offset="0" stop-color="#6b9bcc"/>
+      <stop offset="0.5" stop-color="#4c80b7"/>
+      <stop offset="1" stop-color="#3e70a8"/>
+    </linearGradient>
+    <linearGradient id="tube-shading" gradientUnits="userSpaceOnUse" x1="614" y1="512" x2="911" y2="512">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#f5f5f5"/>
+      <stop offset="0.7" stop-color="#d0d0d0"/>
+      <stop offset="1" stop-color="#e7e7e7"/>
+    </linearGradient>
+    <linearGradient id="label-shading" gradientUnits="userSpaceOnUse" x1="623" y1="512" x2="905" y2="512">
+      <stop offset="0" stop-color="#8eb5d9"/>
+      <stop offset="0.5" stop-color="#5b88b6"/>
+      <stop offset="1" stop-color="#3c6591"/>
+    </linearGradient>
+    <linearGradient id="tube-reflection" gradientUnits="userSpaceOnUse" x1="637" y1="512" x2="734" y2="512">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="interior-shading" gradientUnits="userSpaceOnUse" x1="794" y1="625" x2="794" y2="794">
+      <stop offset="0" stop-color="#a5a5a5"/>
+      <stop offset="1" stop-color="#d0d0d0"/>
+    </linearGradient>
+    <linearGradient id="foot-shading" gradientUnits="userSpaceOnUse" x1="794" y1="812" x2="794" y2="874">
+      <stop offset="0" stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#c5c5c5"/>
+    </linearGradient>
+    <radialGradient id="ground-shadow">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.3"/>
+      <stop offset="0.4" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="0.7" stop-color="#000000" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="background">
+    </g>
+  <g id="cast-shadows" fill="url(#ground-shadow)">
+    <ellipse cx="375" cy="835" rx="375" ry="90"/>
+    <ellipse cx="794" cy="905" rx="230" ry="55"/>
+  </g>
+  <g id="brush-handle">
+    <path fill="#693b05" d="M419 468 839 20C852 6 870 5 884 15 899 25 902 44 893 60L521 561Z"/>
+    <path fill="url(#wood)" d="M439 474 847 36C853 28 861 26 869 32 876 37 878 44 873 52L510 538Z"/>
+    <path fill="#f4b15b" opacity="0.5" d="M853 37C856 32 862 32 865 36 869 40 866 45 862 46 857 48 852 44 852 40 852 39 852 38 853 37Z"/>
+  </g>
+  <g id="brush-ferrule">
+    <path fill="#8e908b" d="M244 701 393 499 404 493 401 465C428 463 457 480 480 503 503 525 521 552 529 579L499 580 496 590 305 757Z"/>
+    <path fill="url(#steel)" d="M271 699 409 515 426 506 424 488C451 497 480 527 500 558L485 558 477 578 305 727Z"/>
+    <path fill="#ffffff" d="M282 688 396 556C400 551 406 551 411 555 416 559 416 565 411 570L300 701C295 707 288 707 283 702 279 699 279 693 282 688Z"/>
+    <path fill="#ffffff" opacity="0.6" d="M414 532C416 520 428 512 439 515 451 518 457 529 453 540 450 550 439 556 428 553 418 550 411 541 414 532Z"/>
+  </g>
+  <g id="brush-bristles">
+    <path fill="url(#bristle-shading)" d="M38 869 154 730C175 706 201 695 228 696 256 695 282 709 297 732 311 753 309 777 300 802 292 826 277 844 253 854 224 867 189 870 154 870Z"/>
+    <path fill="#8e8f8c" d="M196 736C201 722 214 716 226 720 238 724 244 736 240 748 236 760 224 767 212 763 200 759 193 748 196 736Z"/>
+    <path fill="#8e8f8c" d="M96 840C125 817 152 789 168 765 172 759 179 757 185 761 193 765 195 774 189 782 170 806 131 829 96 840Z"/>
+  </g>
+  <g id="paint-tube-cap">
+    <path fill="url(#handle-shading)" d="M622 205C622 170 684 146 759 146 835 146 896 170 896 205V280C896 300 881 315 860 321H655C635 315 622 300 622 280Z"/>
+    <path fill="url(#cap-shading)" d="M643 205C643 183 695 166 759 166 823 166 875 183 875 205V280C875 288 870 294 860 299H660C649 294 643 288 643 280Z"/>
+    <path fill="#ffffff" opacity="0.3" d="M661 200C667 196 675 194 683 192V262C675 264 667 266 661 270Z"/>
+    <path fill="#ffffff" opacity="0.3" d="M704 187C711 185 719 183 726 183V254C719 254 711 255 704 257Z"/>
+    <path fill="#ffffff" opacity="0.3" d="M747 183C753 182 761 182 768 183V253C761 253 753 253 747 253Z"/>
+    <path fill="#2b5b98" d="M660 288C672 280 713 276 759 276 806 276 847 280 860 288 864 290 864 294 860 297 835 305 684 305 660 297 657 294 657 290 660 288Z"/>
+  </g>
+  <g id="paint-tube-body">
+    <path fill="#5b5b5a" d="M587 794 608 375 660 294C666 288 707 282 759 282 811 282 852 288 860 294L916 362 966 794Z"/>
+    <path fill="url(#tube-shading)" d="M608 790 628 381 671 311C684 303 719 300 759 300 800 300 835 303 850 311L897 370 945 790Z"/>
+  </g>
+  <g id="tube-label">
+    <path fill="#ffffff" d="M628 381 671 311C684 303 719 300 759 300 800 300 835 303 850 311L897 370 905 444C870 428 812 422 759 422 707 422 655 428 623 439Z"/>
+    <path fill="url(#tube-reflection)" d="M649 433 666 371C684 364 704 361 725 359L732 561 666 567 666 433Z"/>
+    <path fill="url(#label-shading)" d="M728 358C777 355 828 358 867 364L877 378 899 579C858 565 800 558 734 558Z"/>
+    <path fill="#d0d0d0" opacity="0.6" d="M867 364 897 370 905 444 883 436 877 378Z"/>
+    <path fill="url(#tube-reflection)" d="M623 439C655 428 707 422 759 422 812 422 870 428 905 444L922 585C887 567 823 558 759 558 704 558 655 563 617 575Z"/>
+    <path fill="#ffffff" opacity="0.2" d="M623 439 649 433 642 568 617 575Z"/>
+    <path fill="#ffffff" opacity="0.2" d="M883 436 905 444 922 585 899 579Z"/>
+  </g>
+  <g id="tube-bottom-interior">
+    <path fill="url(#interior-shading)" d="M631 790C666 701 713 627 775 626 840 625 893 701 923 790Z"/>
+  </g>
+  <g id="tube-bottom-rim">
+    <path fill="#5b5b5a" d="M585 790H971C988 790 1003 804 1003 821V865C1003 882 989 896 971 896H585C567 896 555 882 555 865V821C555 804 567 790 585 790Z"/>
+    <path fill="url(#foot-shading)" d="M585 812H971C977 812 981 816 981 821V865C981 870 977 874 971 874H585C580 874 576 870 576 865V821C576 816 580 812 585 812Z"/>
+  </g>
+</svg>

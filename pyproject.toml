@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usvg-studio"
+version = "0.1.0"
+description = "Tooling around baidu/Unlimited-SVG: image -> editable SVG -> video-driven animated SVG, plus ComfyUI nodes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy",
+  "pillow",
+  "lxml",
+  "opencv-python-headless>=4.8",
+  "resvg-py>=0.2",
+]
+
+[project.optional-dependencies]
+vllm-client = ["openai>=1.0"]
+# in-process model; versions pinned to the official infer_hf.py
+hf = ["torch", "transformers==4.46.3", "tokenizers==0.20.3", "safetensors", "einops", "addict",
+      "easydict", "accelerate", "huggingface_hub"]
+app = ["gradio>=4.0", "openai>=1.0"]
+eval = ["scikit-image"]
+i2v = ["diffusers", "torch"]
+dev = ["pytest", "scikit-image", "cairosvg"]
+
+[project.scripts]
+usvg = "usvg_studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["usvg_studio*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

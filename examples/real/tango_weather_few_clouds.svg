@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0.00 0.00 1024.00 1024.00">
+  <defs>
+    <linearGradient id="ray-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc16b"/>
+      <stop offset="1" stop-color="#ffd18a"/>
+    </linearGradient>
+    <linearGradient id="sun-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb13e"/>
+      <stop offset="1" stop-color="#ffb13e"/>
+    </linearGradient>
+    <linearGradient id="sun-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7a0"/>
+      <stop offset="1" stop-color="#ffd33e"/>
+    </linearGradient>
+    <linearGradient id="cloud-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab6"/>
+    </linearGradient>
+    <linearGradient id="distant-cloud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab7"/>
+    </linearGradient>
+    <linearGradient id="front-cloud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab7"/>
+    </linearGradient>
+    <linearGradient id="front-lobe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab7"/>
+    </linearGradient>
+    <linearGradient id="upper-lobe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab7"/>
+    </linearGradient>
+    <linearGradient id="side-lobe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9bab7"/>
+    </linearGradient>
+  </defs>
+
+  <g id="background">
+    </g>
+
+  <g id="rear-storm-cloud">
+    <path fill="#898c85" d="M150 704C91 704 43 656 43 597 43 550 72 509 111 492 97 470 85 444 87 416 90 360 140 320 198 320 215 320 231 324 245 330 264 285 300 256 345 256 404 256 451 300 451 358 451 375 448 390 442 404 474 421 495 456 495 495 495 544 460 584 413 595 400 600 385 602 369 602Z"/>
+    <path fill="url(#distant-cloud)" d="M150 683C102 683 65 645 65 597 65 560 88 528 121 512 110 495 105 476 107 457 111 416 150 384 198 384 218 384 238 391 255 402 275 340 305 299 345 299 393 299 431 338 431 388 431 399 428 410 424 420 457 435 475 464 475 495 475 535 445 567 404 576 390 579 375 580 360 580Z"/>
+    <path fill="#ffffff" opacity="0.2" d="M128 512C128 455 160 405 205 405 230 405 252 416 268 433 250 457 240 486 240 515 240 550 250 580 268 602H150C102 602 85 560 128 512Z"/>
+  </g>
+
+  <g id="suns-rays">
+    <g id="upper-ray">
+      <path fill="url(#ray-glow)" d="M512 30 574 206Q512 193 450 206Z"/>
+      <path fill="#ffd18a" d="M512 78 551 186Q512 181 473 186Z"/>
+      <path fill="#fff8a5" d="M512 87 547 185Q512 181 477 185Z"/>
+      <path fill="#fff9a5" d="M512 139 527 184Q512 182 497 184Z"/>
+    </g>
+    <g id="upper-left-ray">
+      <path fill="url(#ray-glow)" d="M171 171 340 251Q288 285 251 340Z"/>
+      <path fill="#ffd18a" d="M205 205 309 251Q278 275 255 309Z"/>
+      <path fill="#fff8a5" d="M210 210 307 255Q280 275 256 304Z"/>
+      <path fill="#fff9a5" d="M249 248 290 265Q272 280 259 295Z"/>
+    </g>
+    <g id="upper-right-ray">
+      <path fill="url(#ray-glow)" d="M853 171 773 340Q736 288 684 251Z"/>
+      <path fill="#ffd18a" d="M819 205 769 309Q744 278 714 255Z"/>
+      <path fill="#fff8a5" d="M815 210 768 304Q744 275 718 255Z"/>
+      <path fill="#fff9a5" d="M776 248 735 265Q752 280 765 295Z"/>
+    </g>
+    <g id="right-ray">
+      <path fill="url(#ray-glow)" d="M818 450 994 512 818 574Q831 512 818 450Z"/>
+      <path fill="#ffd18a" d="M838 473 947 512 838 551Q842 512 838 473Z"/>
+      <path fill="#fff8a5" d="M839 476 944 512 839 548Q842 512 839 476Z"/>
+      <path fill="#fff9a5" d="M840 512 885 512 840 528Z"/>
+    </g>
+    <g id="lower-ray">
+      <path fill="url(#ray-glow)" d="M450 853 512 994 574 853Q512 866 450 853Z"/>
+      <path fill="#ffd18a" d="M473 853 512 947 551 853Q512 858 473 853Z"/>
+      <path fill="#fff8a5" d="M477 853 512 944 547 853Q512 858 477 853Z"/>
+      <path fill="#fff9a5" d="M512 853 512 884 507 853Z"/>
+    </g>
+    <g id="lower-left-ray">
+      <path fill="url(#ray-glow)" d="M251 684 340 773 171 853Z"/>
+      <path fill="#ffd18a" d="M255 714 309 769 205 819Z"/>
+      <path fill="#fff8a5" d="M256 718 307 768 208 815Z"/>
+      <path fill="#fff9a5" d="M256 720 290 754Q268 771 249 775Z"/>
+    </g>
+    <g id="left-ray">
+      <path fill="url(#ray-glow)" d="M30 512 206 450Q193 512 206 574Z"/>
+      <path fill="#ffd18a" d="M73 512 186 473Q181 512 186 551Z"/>
+      <path fill="#fff8a5" d="M78 512 185 475Q181 512 185 548Z"/>
+      <path fill="#fff9a5" d="M139 512 184 496Q181 512 184 528Z"/>
+    </g>
+  </g>
+
+  <g id="solar-disc">
+    <path fill="url(#sun-rim)" d="M512 234C665 234 789 358 789 512 789 665 665 789 512 789 358 789 234 665 234 512 234 358 358 234 512 234Z"/>
+    <path fill="#fff8a0" d="M512 256C653 256 768 371 768 512 768 653 653 768 512 768 371 768 256 653 256 512 256 371 371 256 512 256Z"/>
+    <path fill="url(#sun-light)" d="M512 277C642 277 747 382 747 512 747 642 642 747 512 747 382 747 277 642 277 512 277 382 382 277 512 277Z"/>
+  </g>
+
+  <g id="foreground-cloud">
+    <path fill="#898c85" d="M470 874C411 874 363 826 363 766 363 730 381 699 411 680 407 670 405 660 405 649 405 584 457 533 522 533 538 533 553 537 566 543 585 499 625 469 672 469 720 469 760 499 779 542 791 536 805 533 820 533 886 533 939 585 939 650 939 661 937 671 934 681 963 701 982 732 982 768 982 826 934 874 874 874Z"/>
+    <path fill="url(#cloud-body)" d="M470 853C422 853 384 815 384 766 384 732 405 703 436 690 430 678 427 664 427 650 427 598 470 555 522 555 543 555 561 562 578 573 590 525 627 490 672 490 718 490 756 525 766 573 783 561 801 555 820 555 873 555 916 598 916 650 916 686 896 717 868 734 890 727 908 714 921 698 945 714 960 739 960 768 960 815 922 853 874 853Z"/>
+  </g>
+
+  <g id="distant-cloud-billows">
+    <path fill="url(#upper-lobe)" d="M597 585C597 544 630 512 672 512 713 512 747 544 747 585 747 625 713 658 672 658 630 658 597 625 597 585Z"/>
+    <path fill="url(#side-lobe)" d="M750 625C762 595 791 576 823 576 864 576 897 609 897 650 897 691 864 724 823 724 791 724 762 705 750 675 745 660 745 641 750 625Z"/>
+    <path fill="url(#front-cloud)" d="M512 589C550 589 582 620 582 658 582 696 550 728 512 728 474 728 448 696 448 658 448 620 474 589 512 589Z"/>
+  </g>
+
+  <g id="foreground-cloud-billows">
+    <path fill="url(#front-cloud)" d="M512 717C512 639 576 576 653 576 715 576 766 614 781 668 770 664 759 661 747 661 700 661 661 700 661 747 661 784 684 816 715 832H589C546 811 512 768 512 717Z"/>
+    <path fill="url(#front-cloud)" d="M410 768C410 732 437 704 470 704 504 704 531 732 531 768 531 803 504 832 470 832 437 832 410 803 410 768Z"/>
+  </g>
+</svg>
